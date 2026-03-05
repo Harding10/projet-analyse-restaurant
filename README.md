@@ -46,18 +46,8 @@ L'objectif de ce projet est de réaliser un audit complet des données de consom
 
     Installation et Utilisation
 
-    Clonez le dépôt : git clone https://github.com/ton-pseudo/nom-du-repo.git
+    Clonez le dépôt : git clone https://github.com/Harding10/projet-analyse-restaurant.git
 
     Installez les dépendances : pip install -r requirements.txt
 
     Lancez le notebook : jupyter notebook
-
-Comment l'ajouter sur GitHub ?
-
-    Crée un nouveau fichier dans ton dépôt sur l'interface GitHub.
-
-    Nomme-le README.md (l'extension .md est pour "Markdown").
-
-    Colle le texte ci-dessus.
-
-    Pour l'image, assure-toi d'avoir un dossier visuals dans ton GitHub avec ta photo dedans, et le lien ![Texte](visuals/nom_image.png) l'affichera automatiquement !
