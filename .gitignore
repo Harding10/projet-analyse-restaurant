@@ -1,0 +1,24 @@
+# Environnements virtuels (Le plus important !)
+.venv/
+venv/
+env/
+ENV/
+bin/
+lib/
+include/
+share/
+
+# Cache Python
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Dossiers systèmes
+.DS_Store
+Thumbs.db
+
+# Données (Optionnel : si tes fichiers CSV sont très gros)
+# data/*.csv
